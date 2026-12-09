@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Animation Studio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #172033;
+      color: white;
+      text-align: center;
+      padding: 40px 15px;
+      margin: 0;
+    }
+
+    h1 {
+      color: #ffb347;
+      font-size: 32px;
+    }
+
+    .card {
+      background: #26344d;
+      padding: 25px;
+      border-radius: 15px;
+      max-width: 450px;
+      margin: 25px auto;
+      box-shadow: 0 5px 20px #0005;
+    }
+
+    button {
+      background: #ff9f43;
+      color: #172033;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    footer {
+      color: #b8c3d6;
+      margin-top: 40px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>AI Animation Studio</h1>
+
+  <div class="card">
+    <h2>My First 3D Animation Project</h2>
+
+    <p>Welcome to my animation studio!</p>
+
+    <p>Created with GitHub and Prisma3D.</p>
+
+    <button onclick="showMessage()">
+      Start Animation Journey
+    </button>
+  </div>
+
+  <footer>
+    AI Animation Studio | 2026
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("Welcome to AI Animation Studio!");
+    }
+  </script>
+
+</body>
+</html>
